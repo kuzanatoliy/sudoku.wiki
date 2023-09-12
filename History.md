@@ -6,6 +6,6 @@
 
 [S-4: add prettier configuration](https://github.com/kuzanatoliy/sudoku/issues/5) - Done
 
-[S-5: update commitlint configuration](https://github.com/kuzanatoliy/sudoku/issues/7)
+[S-5: update commitlint configuration](https://github.com/kuzanatoliy/sudoku/issues/7) - Done
 
-[S-6: git hooks](https://github.com/kuzanatoliy/sudoku/issues/8)
+[S-6: git hooks](https://github.com/kuzanatoliy/sudoku/issues/8) - Done
