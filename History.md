@@ -5,3 +5,5 @@
 [S-3: add commitlint configuration](https://github.com/kuzanatoliy/sudoku/issues/1) - Done
 
 [S-4: add prettier configuration](https://github.com/kuzanatoliy/sudoku/issues/5) - Done
+
+[S-5: update commitlint configuration](https://github.com/kuzanatoliy/sudoku/issues/7)
