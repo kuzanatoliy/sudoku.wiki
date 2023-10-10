@@ -11,3 +11,5 @@
 [S-6: git hooks](https://github.com/kuzanatoliy/sudoku/issues/8) - Done
 
 [S-7: configure vite with solidjs](https://github.com/kuzanatoliy/sudoku/issues/10)
+
+[S-8: configure storybook](https://github.com/kuzanatoliy/sudoku/issues/11)
