@@ -13,3 +13,5 @@
 [S-7: configure vite with solidjs](https://github.com/kuzanatoliy/sudoku/issues/10) - Done
 
 [S-8: configure storybook](https://github.com/kuzanatoliy/sudoku/issues/11)
+
+[S-9: create sudocu item control element](https://github.com/kuzanatoliy/sudoku/issues/13)
