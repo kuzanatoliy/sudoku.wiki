@@ -19,3 +19,7 @@
 [S-10: implement sudocu play field](https://github.com/kuzanatoliy/sudoku/issues/14)
 
 [S-11: add sudocu plays](https://github.com/kuzanatoliy/sudoku/issues/15)
+
+[S-12: configure unit tests](https://github.com/kuzanatoliy/sudoku/issues/16)
+
+[S-13: update prettier & commitlint dependencies](https://github.com/kuzanatoliy/sudoku/issues/17)
