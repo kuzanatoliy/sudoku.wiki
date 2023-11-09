@@ -1,4 +1,4 @@
-[S-1: create pipeline](https://github.com/kuzanatoliy/sudoku/issues/3)
+[S-1: create pipeline](https://github.com/kuzanatoliy/sudoku/issues/3) - Done
 
 [S-2: create sudoku engine](https://github.com/kuzanatoliy/sudoku/issues/2)
 
@@ -12,7 +12,7 @@
 
 [S-7: configure vite with solidjs](https://github.com/kuzanatoliy/sudoku/issues/10) - Done
 
-[S-8: configure storybook](https://github.com/kuzanatoliy/sudoku/issues/11)
+[S-8: configure storybook](https://github.com/kuzanatoliy/sudoku/issues/11) - Done
 
 [S-9: create sudocu item control element](https://github.com/kuzanatoliy/sudoku/issues/13)
 
@@ -22,4 +22,4 @@
 
 [S-12: configure unit tests](https://github.com/kuzanatoliy/sudoku/issues/16)
 
-[S-13: update prettier & commitlint dependencies](https://github.com/kuzanatoliy/sudoku/issues/17)
+[S-13: update prettier & commitlint dependencies](https://github.com/kuzanatoliy/sudoku/issues/17) - Done
