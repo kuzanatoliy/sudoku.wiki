@@ -26,11 +26,11 @@
 
 [S-14: configure eslint on the project](https://github.com/kuzanatoliy/sudoku/issues/21)
 
-[S-15: configure absolute paths in the project](https://github.com/kuzanatoliy/sudoku/issues/22)
+[S-15: configure absolute paths in the project](https://github.com/kuzanatoliy/sudoku/issues/22) - Done
 
 [S-16: add global theme variable](https://github.com/kuzanatoliy/sudoku/issues/23)
 
-[S-17: clean up unused stories](https://github.com/kuzanatoliy/sudoku/issues/24)
+[S-17: clean up unused stories](https://github.com/kuzanatoliy/sudoku/issues/24) - Done
 
 [S-18: add interactive styles for sudoku play](https://github.com/kuzanatoliy/sudoku/issues/26)
 
