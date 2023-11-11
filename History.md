@@ -14,12 +14,23 @@
 
 [S-8: configure storybook](https://github.com/kuzanatoliy/sudoku/issues/11) - Done
 
-[S-9: create sudocu item control element](https://github.com/kuzanatoliy/sudoku/issues/13)
+[S-9: create sudocu control element](https://github.com/kuzanatoliy/sudoku/issues/13)
 
-[S-10: implement sudocu play field](https://github.com/kuzanatoliy/sudoku/issues/14)
+[S-10: implement sudocu play field](https://github.com/kuzanatoliy/sudoku/issues/14) - Done
 
 [S-11: add sudocu plays](https://github.com/kuzanatoliy/sudoku/issues/15) - In progress
 
 [S-12: configure unit tests](https://github.com/kuzanatoliy/sudoku/issues/16)
 
 [S-13: update prettier & commitlint dependencies](https://github.com/kuzanatoliy/sudoku/issues/17) - Done
+
+[S-14: configure eslint on the project](https://github.com/kuzanatoliy/sudoku/issues/21)
+
+[S-15: configure absolute paths in the project](https://github.com/kuzanatoliy/sudoku/issues/22)
+
+[S-16: add global theme variable](https://github.com/kuzanatoliy/sudoku/issues/23)
+
+[S-17: clean up unused stories](https://github.com/kuzanatoliy/sudoku/issues/24)
+
+[S-18: add interactive styles for sudoku play](https://github.com/kuzanatoliy/sudoku/issues/26)
+
