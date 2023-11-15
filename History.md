@@ -24,7 +24,7 @@
 
 [S-13: update prettier & commitlint dependencies](https://github.com/kuzanatoliy/sudoku/issues/17) - Done
 
-[S-14: configure eslint on the project](https://github.com/kuzanatoliy/sudoku/issues/21)
+[S-14: configure eslint on the project](https://github.com/kuzanatoliy/sudoku/issues/21) - Done
 
 [S-15: configure absolute paths in the project](https://github.com/kuzanatoliy/sudoku/issues/22) - Done
 
