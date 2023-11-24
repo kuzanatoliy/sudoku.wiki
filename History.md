@@ -20,7 +20,7 @@
 
 [S-11: add sudocu plays](https://github.com/kuzanatoliy/sudoku/issues/15) - In progress
 
-[S-12: configure unit tests](https://github.com/kuzanatoliy/sudoku/issues/16)
+[S-12: configure unit tests](https://github.com/kuzanatoliy/sudoku/issues/16) - Done
 
 [S-13: update prettier & commitlint dependencies](https://github.com/kuzanatoliy/sudoku/issues/17) - Done
 
