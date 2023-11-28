@@ -14,7 +14,7 @@
 
 [S-8: configure storybook](https://github.com/kuzanatoliy/sudoku/issues/11) - Done
 
-[S-9: create sudocu control element](https://github.com/kuzanatoliy/sudoku/issues/13)
+[S-9: create sudocu control element](https://github.com/kuzanatoliy/sudoku/issues/13) - Done
 
 [S-10: implement sudocu play field](https://github.com/kuzanatoliy/sudoku/issues/14) - Done
 
