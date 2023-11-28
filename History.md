@@ -28,7 +28,7 @@
 
 [S-15: configure absolute paths in the project](https://github.com/kuzanatoliy/sudoku/issues/22) - Done
 
-[S-16: add global theme variable](https://github.com/kuzanatoliy/sudoku/issues/23)
+[S-16: add global theme variable](https://github.com/kuzanatoliy/sudoku/issues/23) - Done
 
 [S-17: clean up unused stories](https://github.com/kuzanatoliy/sudoku/issues/24) - Done
 
