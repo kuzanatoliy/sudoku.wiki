@@ -1,6 +1,6 @@
 [S-1: create pipeline](https://github.com/kuzanatoliy/sudoku/issues/3) - Done
 
-[S-2: create sudoku engine](https://github.com/kuzanatoliy/sudoku/issues/2)
+[S-2: create sudoku engine](https://github.com/kuzanatoliy/sudoku/issues/2) - Done
 
 [S-3: add commitlint configuration](https://github.com/kuzanatoliy/sudoku/issues/1) - Done
 
