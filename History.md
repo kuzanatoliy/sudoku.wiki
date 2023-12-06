@@ -35,3 +35,5 @@
 [S-18: add interactive styles for sudoku play](https://github.com/kuzanatoliy/sudoku/issues/26)
 
 [S-19: migrate application to vite 5+](https://github.com/kuzanatoliy/sudoku/issues/30)
+
+[S-20: add branch cleaning pipeline](https://github.com/kuzanatoliy/sudoku/issues/36)
