@@ -36,4 +36,4 @@
 
 [S-19: migrate application to vite 5+](https://github.com/kuzanatoliy/sudoku/issues/30)
 
-[S-20: add branch cleaning pipeline](https://github.com/kuzanatoliy/sudoku/issues/36)
+[S-20: add branch cleaning pipeline](https://github.com/kuzanatoliy/sudoku/issues/36) - Done
