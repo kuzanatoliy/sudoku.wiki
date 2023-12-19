@@ -32,8 +32,12 @@
 
 [S-17: clean up unused stories](https://github.com/kuzanatoliy/sudoku/issues/24) - Done
 
-[S-18: add interactive styles for sudoku play](https://github.com/kuzanatoliy/sudoku/issues/26)
+[S-18: add interactive styles for sudoku play](https://github.com/kuzanatoliy/sudoku/issues/26) - Done
 
 [S-19: migrate application to vite 5+](https://github.com/kuzanatoliy/sudoku/issues/30)
 
 [S-20: add branch cleaning pipeline](https://github.com/kuzanatoliy/sudoku/issues/36) - Done
+
+[S-21: integrate sudoku engine into UI](https://github.com/kuzanatoliy/sudoku/issues/39)
+
+[S-22: implement homepage](https://github.com/kuzanatoliy/sudoku/issues/40)
