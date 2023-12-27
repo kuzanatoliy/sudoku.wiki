@@ -38,6 +38,6 @@
 
 [S-20: add branch cleaning pipeline](https://github.com/kuzanatoliy/sudoku/issues/36) - Done
 
-[S-21: integrate sudoku engine into UI](https://github.com/kuzanatoliy/sudoku/issues/39)
+[S-21: integrate sudoku engine into UI](https://github.com/kuzanatoliy/sudoku/issues/39) - Done
 
 [S-22: implement homepage](https://github.com/kuzanatoliy/sudoku/issues/40)
