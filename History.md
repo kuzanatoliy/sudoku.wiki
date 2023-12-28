@@ -40,4 +40,4 @@
 
 [S-21: integrate sudoku engine into UI](https://github.com/kuzanatoliy/sudoku/issues/39) - Done
 
-[S-22: implement homepage](https://github.com/kuzanatoliy/sudoku/issues/40)
+[S-22: implement homepage](https://github.com/kuzanatoliy/sudoku/issues/40) - Done
