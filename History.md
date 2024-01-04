@@ -42,9 +42,9 @@
 
 [S-22: implement homepage](https://github.com/kuzanatoliy/sudoku/issues/40) - Done
 
-[S-23: create page footer](https://github.com/kuzanatoliy/sudoku/issues/43)
+[S-23: create page footer](https://github.com/kuzanatoliy/sudoku/issues/43) - Done
 
-[S-24: implement application header](https://github.com/kuzanatoliy/sudoku/issues/44)
+[S-24: implement application header](https://github.com/kuzanatoliy/sudoku/issues/44) - Done
 
 [S-25: adapt play field for different devices](https://github.com/kuzanatoliy/sudoku/issues/45)
 
