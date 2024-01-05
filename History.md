@@ -55,3 +55,7 @@
 [S-28: implement menu that allows to chose sudoku](https://github.com/kuzanatoliy/sudoku/issues/50)
 
 [S-29: add ability to check that play is complited](https://github.com/kuzanatoliy/sudoku/issues/51)
+
+[S-30: fix problem with rerendering for dev mode](https://github.com/kuzanatoliy/sudoku/issues/53)
+
+[S-31: need to add ability to navigate between sudoku items by arrows](https://github.com/kuzanatoliy/sudoku/issues/54)
