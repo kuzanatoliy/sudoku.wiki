@@ -46,7 +46,7 @@
 
 [S-24: implement application header](https://github.com/kuzanatoliy/sudoku/issues/44) - Done
 
-[S-25: adapt play field for different devices](https://github.com/kuzanatoliy/sudoku/issues/45)
+[S-25: adapt play field for different devices](https://github.com/kuzanatoliy/sudoku/issues/45) - Done
 
 [S-26: implement calculation of play term](https://github.com/kuzanatoliy/sudoku/issues/46)
 
