@@ -63,3 +63,5 @@
 [S-32: implement not found page](https://github.com/kuzanatoliy/sudoku/issues/57)
 
 [S-33: refactor sudoku page](https://github.com/kuzanatoliy/sudoku/issues/58)
+
+[S-34: integrate eslint rules in the project and update eslint dependencies](https://github.com/kuzanatoliy/sudoku/issues/59)
