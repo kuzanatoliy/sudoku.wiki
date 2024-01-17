@@ -48,7 +48,7 @@
 
 [S-25: adapt play field for different devices](https://github.com/kuzanatoliy/sudoku/issues/45) - Done
 
-[S-26: implement calculation of play term](https://github.com/kuzanatoliy/sudoku/issues/46)
+[S-26: implement calculation of play term](https://github.com/kuzanatoliy/sudoku/issues/46) - Done
 
 [S-27: add dark theme for sudoku battle](https://github.com/kuzanatoliy/sudoku/issues/49)
 
