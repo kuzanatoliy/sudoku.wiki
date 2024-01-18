@@ -66,4 +66,4 @@
 
 [S-34: integrate eslint rules in the project and update eslint dependencies](https://github.com/kuzanatoliy/sudoku/issues/59)
 
-[S-35: poc investigate test run optimization for vitest](https://github.com/kuzanatoliy/sudoku/issues/60)
+[S-35: poc investigate test run optimization for vitest](https://github.com/kuzanatoliy/sudoku/issues/60) - Done
