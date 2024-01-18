@@ -70,3 +70,4 @@
 
 [S-36: implement home page](https://github.com/kuzanatoliy/sudoku/issues/63)
 
+[S-37: add russian localization](https://github.com/kuzanatoliy/sudoku/issues/64)
