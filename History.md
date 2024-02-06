@@ -72,4 +72,4 @@
 
 [S-37: add russian localization](https://github.com/kuzanatoliy/sudoku/issues/64)
 
-[S-38: check vmThreads](https://github.com/kuzanatoliy/sudoku/issues/67)
+[S-38: check vmThreads](https://github.com/kuzanatoliy/sudoku/issues/67) - Done
