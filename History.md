@@ -73,3 +73,13 @@
 [S-37: add russian localization](https://github.com/kuzanatoliy/sudoku/issues/64)
 
 [S-38: check vmThreads](https://github.com/kuzanatoliy/sudoku/issues/67) - Done
+
+[S-39: Migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/sudoku/issues/69)
+
+[S-40: implement input component](https://github.com/kuzanatoliy/sudoku/issues/71)
+
+[S-41: implement textarea component](https://github.com/kuzanatoliy/sudoku/issues/72)
+
+[S-42: implement email component](https://github.com/kuzanatoliy/sudoku/issues/73)
+
+[S-43: implement page that allows to setnd emails](https://github.com/kuzanatoliy/sudoku/issues/74)
