@@ -84,4 +84,4 @@
 
 [S-43: implement page that allows to setnd emails](https://github.com/kuzanatoliy/sudoku/issues/74)
 
-[S-44: update button component for using modern technologies](https://github.com/kuzanatoliy/sudoku/issues/75)
+[S-44: update button component for using modern technologies](https://github.com/kuzanatoliy/sudoku/issues/75) - Done
