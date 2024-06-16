@@ -34,7 +34,7 @@
 
 [S-18: add interactive styles for sudoku play](https://github.com/kuzanatoliy/sudoku/issues/26) - Done
 
-[S-19: migrate application to vite 5+](https://github.com/kuzanatoliy/sudoku/issues/30)
+[S-19: migrate application to vite 5+](https://github.com/kuzanatoliy/sudoku/issues/30) - Done
 
 [S-20: add branch cleaning pipeline](https://github.com/kuzanatoliy/sudoku/issues/36) - Done
 
@@ -74,7 +74,7 @@
 
 [S-38: check vmThreads](https://github.com/kuzanatoliy/sudoku/issues/67) - Done
 
-[S-39: Migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/sudoku/issues/69)
+[S-39: Migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/sudoku/issues/69) - Done
 
 [S-40: implement input component](https://github.com/kuzanatoliy/sudoku/issues/71)
 
