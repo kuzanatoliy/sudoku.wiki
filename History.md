@@ -76,9 +76,9 @@
 
 [S-39: Migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/sudoku/issues/69) - Done
 
-[S-40: implement input component](https://github.com/kuzanatoliy/sudoku/issues/71)
+[S-40: implement input component](https://github.com/kuzanatoliy/sudoku/issues/71) - Done
 
-[S-41: implement textarea component](https://github.com/kuzanatoliy/sudoku/issues/72)
+[S-41: implement textarea component](https://github.com/kuzanatoliy/sudoku/issues/72) - Done
 
 [S-42: implement email component](https://github.com/kuzanatoliy/sudoku/issues/73)
 
