@@ -87,3 +87,7 @@
 [S-44: update button component for using modern technologies](https://github.com/kuzanatoliy/sudoku/issues/75) - Done
 
 [S-45: update documentation](https://github.com/kuzanatoliy/sudoku/issues/81) - Done
+
+[S-46: implement Details component](https://github.com/kuzanatoliy/sudoku/issues/83)
+
+[S-47: Implement Pill component](https://github.com/kuzanatoliy/sudoku/issues/84)
