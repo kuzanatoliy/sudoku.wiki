@@ -74,7 +74,7 @@
 
 [S-38: check vmThreads](https://github.com/kuzanatoliy/sudoku/issues/67) - Done
 
-[S-39: Migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/sudoku/issues/69) - Done
+[S-39: migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/sudoku/issues/69) - Done
 
 [S-40: implement input component](https://github.com/kuzanatoliy/sudoku/issues/71) - Done
 
