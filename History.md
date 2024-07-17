@@ -91,3 +91,5 @@
 [S-46: implement Details component](https://github.com/kuzanatoliy/sudoku/issues/83)
 
 [S-47: Implement Pill component](https://github.com/kuzanatoliy/sudoku/issues/84)
+
+[S-48: configure @testing-library/jest-dom package](https://github.com/kuzanatoliy/sudoku/issues/85)
