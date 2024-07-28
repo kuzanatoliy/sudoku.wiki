@@ -88,8 +88,16 @@
 
 [S-45: update documentation](https://github.com/kuzanatoliy/sudoku/issues/81) - Done
 
-[S-46: implement Details component](https://github.com/kuzanatoliy/sudoku/issues/83)
+[S-46: implement Details component](https://github.com/kuzanatoliy/sudoku/issues/83) - Done
 
-[S-47: Implement Pill component](https://github.com/kuzanatoliy/sudoku/issues/84)
+[S-47: Implement Pill component](https://github.com/kuzanatoliy/sudoku/issues/84) - Done
 
 [S-48: configure @testing-library/jest-dom package](https://github.com/kuzanatoliy/sudoku/issues/85) - Done
+
+[S-49: implement validation functionality](https://github.com/kuzanatoliy/sudoku/issues/89)
+
+[S-50: implement note component](https://github.com/kuzanatoliy/sudoku/issues/90)
+
+[S-51: implement form management system](https://github.com/kuzanatoliy/sudoku/issues/91)
+
+[S-52: the contact me form should display note with list of validation errors](https://github.com/kuzanatoliy/sudoku/issues/92)
