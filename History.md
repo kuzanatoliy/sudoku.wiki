@@ -96,7 +96,7 @@
 
 [S-49: implement validation functionality](https://github.com/kuzanatoliy/sudoku/issues/89)
 
-[S-50: implement note component](https://github.com/kuzanatoliy/sudoku/issues/90)
+[S-50: implement note component](https://github.com/kuzanatoliy/sudoku/issues/90) - Done
 
 [S-51: implement form management system](https://github.com/kuzanatoliy/sudoku/issues/91)
 
