@@ -94,7 +94,7 @@
 
 [S-48: configure @testing-library/jest-dom package](https://github.com/kuzanatoliy/sudoku/issues/85) - Done
 
-[S-49: implement validation functionality](https://github.com/kuzanatoliy/sudoku/issues/89)
+[S-49: implement validation functionality](https://github.com/kuzanatoliy/sudoku/issues/89) - Done
 
 [S-50: implement note component](https://github.com/kuzanatoliy/sudoku/issues/90) - Done
 
