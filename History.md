@@ -101,3 +101,11 @@
 [S-51: implement form management system](https://github.com/kuzanatoliy/sudoku/issues/91)
 
 [S-52: the contact me form should display note with list of validation errors](https://github.com/kuzanatoliy/sudoku/issues/92)
+
+[S-53: implement query function](https://github.com/kuzanatoliy/sudoku/issues/96)
+
+[S-54: implement skeleton component](https://github.com/kuzanatoliy/sudoku/issues/97)
+
+[S-55: implement modal window component](https://github.com/kuzanatoliy/sudoku/issues/98)
+
+[S-56: implement skeleton view for sudoku play page](https://github.com/kuzanatoliy/sudoku/issues/99)
