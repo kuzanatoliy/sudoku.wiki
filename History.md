@@ -102,7 +102,7 @@
 
 [S-52: the contact me form should display note with list of validation errors](https://github.com/kuzanatoliy/sudoku/issues/92)
 
-[S-53: implement query function](https://github.com/kuzanatoliy/sudoku/issues/96)
+[S-53: implement query function](https://github.com/kuzanatoliy/sudoku/issues/96) - Done
 
 [S-54: implement skeleton component](https://github.com/kuzanatoliy/sudoku/issues/97)
 
