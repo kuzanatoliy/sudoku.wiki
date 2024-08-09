@@ -109,3 +109,7 @@
 [S-55: implement modal window component](https://github.com/kuzanatoliy/sudoku/issues/98)
 
 [S-56: implement skeleton view for sudoku play page](https://github.com/kuzanatoliy/sudoku/issues/99)
+
+[S-57: redesign query hook](https://github.com/kuzanatoliy/sudoku/issues/101)
+
+[S-58: implement hook that will trigger confirmation about leaving by condition](https://github.com/kuzanatoliy/sudoku/issues/102)
