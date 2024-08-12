@@ -114,5 +114,4 @@
 
 [S-58: implement hook that will trigger confirmation about leaving by condition](https://github.com/kuzanatoliy/sudoku/issues/102)
 
-[S-59: implement useDebounce hook](https://github.com/kuzanatoliy/sudoku/issues/103)
-
+[S-59: implement useDisclosure hook](https://github.com/kuzanatoliy/sudoku/issues/103)
