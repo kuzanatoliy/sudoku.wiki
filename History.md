@@ -112,6 +112,6 @@
 
 [S-57: redesign query hook](https://github.com/kuzanatoliy/sudoku/issues/101)
 
-[S-58: implement hook that will trigger confirmation about leaving by condition](https://github.com/kuzanatoliy/sudoku/issues/102)
+[S-58: implement hook that will trigger confirmation about leaving by condition](https://github.com/kuzanatoliy/sudoku/issues/102) - Done
 
 [S-59: implement useDisclosure hook](https://github.com/kuzanatoliy/sudoku/issues/103) - Done
