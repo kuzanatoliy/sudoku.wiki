@@ -115,3 +115,9 @@
 [S-58: implement hook that will trigger confirmation about leaving by condition](https://github.com/kuzanatoliy/sudoku/issues/102) - Done
 
 [S-59: implement useDisclosure hook](https://github.com/kuzanatoliy/sudoku/issues/103) - Done
+
+[S-60: implement card component](https://github.com/kuzanatoliy/sudoku/issues/107)
+
+[S-61: update textarea component for adding static message / description](https://github.com/kuzanatoliy/sudoku/issues/108)
+
+[S-62: implement counter input component](https://github.com/kuzanatoliy/sudoku/issues/109)
