@@ -121,3 +121,5 @@
 [S-61: update textarea component for adding static message / description](https://github.com/kuzanatoliy/sudoku/issues/108)
 
 [S-62: implement counter input component](https://github.com/kuzanatoliy/sudoku/issues/109)
+
+[S-63: update outlined type for button component](https://github.com/kuzanatoliy/sudoku/issues/115)
