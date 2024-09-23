@@ -68,7 +68,7 @@
 
 [S-35: poc investigate test run optimization for vitest](https://github.com/kuzanatoliy/sudoku/issues/60) - Done
 
-[S-36: implement home page](https://github.com/kuzanatoliy/sudoku/issues/63)
+[S-36: implement home page](https://github.com/kuzanatoliy/sudoku/issues/63) - Done
 
 [S-37: add russian localization](https://github.com/kuzanatoliy/sudoku/issues/64)
 
