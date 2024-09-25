@@ -123,3 +123,5 @@
 [S-62: implement counter input component](https://github.com/kuzanatoliy/sudoku/issues/109)
 
 [S-63: update outlined type for button component](https://github.com/kuzanatoliy/sudoku/issues/115)
+
+[S-64: investigate and update scss files to avoid legacy sass api](https://github.com/kuzanatoliy/sudoku/issues/117)
