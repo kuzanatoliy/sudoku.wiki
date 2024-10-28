@@ -125,3 +125,6 @@
 [S-63: update outlined type for button component](https://github.com/kuzanatoliy/sudoku/issues/115) - Done
 
 [S-64: investigate and update scss files to avoid legacy sass api](https://github.com/kuzanatoliy/sudoku/issues/117) - Done
+
+[S-65: fix request to plays](https://github.com/kuzanatoliy/sudoku/issues/124) - Done
+
