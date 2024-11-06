@@ -128,3 +128,8 @@
 
 [S-65: fix request to plays](https://github.com/kuzanatoliy/sudoku/issues/124) - Done
 
+[S-66: add navigation menu for core pages](https://github.com/kuzanatoliy/sudoku/issues/127)
+
+[S-67: link component](https://github.com/kuzanatoliy/sudoku/issues/128)
+
+[S-68: fix warrning for publick directory for plays story](https://github.com/kuzanatoliy/sudoku/issues/129)
