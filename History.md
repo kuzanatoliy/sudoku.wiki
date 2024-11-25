@@ -132,4 +132,4 @@
 
 [S-67: link component](https://github.com/kuzanatoliy/sudoku/issues/128)
 
-[S-68: fix warrning for publick directory for plays story](https://github.com/kuzanatoliy/sudoku/issues/129)
+[S-68: fix warrning for publick directory for plays story](https://github.com/kuzanatoliy/sudoku/issues/129) - Done
