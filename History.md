@@ -60,7 +60,7 @@
 
 [S-31: need to add ability to navigate between sudoku items by arrows](https://github.com/kuzanatoliy/sudoku/issues/54) - Done
 
-[S-32: implement not found page](https://github.com/kuzanatoliy/sudoku/issues/57)
+[S-32: implement not found page](https://github.com/kuzanatoliy/sudoku/issues/57) - Done
 
 [S-33: refactor sudoku page](https://github.com/kuzanatoliy/sudoku/issues/58) - Done
 
