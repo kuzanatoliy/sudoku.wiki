@@ -52,7 +52,7 @@
 
 [S-27: add dark theme for sudoku battle](https://github.com/kuzanatoliy/sudoku/issues/49)
 
-[S-28: implement menu that allows to chose sudoku](https://github.com/kuzanatoliy/sudoku/issues/50)
+[S-28: implement menu that allows to chose sudoku](https://github.com/kuzanatoliy/sudoku/issues/50) - Done
 
 [S-29: add ability to check that play is complited](https://github.com/kuzanatoliy/sudoku/issues/51) - Done
 
