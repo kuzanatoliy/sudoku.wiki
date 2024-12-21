@@ -145,3 +145,7 @@
 [S-73: implement list component](https://github.com/kuzanatoliy/sudoku/issues/138)
 
 [S-74: implement select component](https://github.com/kuzanatoliy/sudoku/issues/139)
+
+[S-75: update dependencies](https://github.com/kuzanatoliy/sudoku/issues/140)
+
+[S-76: use permissions in pipelines](https://github.com/kuzanatoliy/sudoku/issues/141)
