@@ -135,3 +135,13 @@
 [S-68: fix warrning for publick directory for plays story](https://github.com/kuzanatoliy/sudoku/issues/129) - Done
 
 [S-69: fix blinking for sudoku play in storybook](https://github.com/kuzanatoliy/sudoku/issues/131)
+
+[S-70: add sudoku plays part 2](https://github.com/kuzanatoliy/sudoku/issues/133)
+
+[S-71: rewrite plays list to grid layout](https://github.com/kuzanatoliy/sudoku/issues/136)
+
+[S-72: menu shoud use icons for mobile view](https://github.com/kuzanatoliy/sudoku/issues/137)
+
+[S-73: implement list component](https://github.com/kuzanatoliy/sudoku/issues/138)
+
+[S-74: implement select component](https://github.com/kuzanatoliy/sudoku/issues/139)
