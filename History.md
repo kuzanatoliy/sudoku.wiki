@@ -149,3 +149,5 @@
 [S-75: update dependencies](https://github.com/kuzanatoliy/sudoku/issues/140)
 
 [S-76: use permissions in pipelines](https://github.com/kuzanatoliy/sudoku/issues/141)
+
+[S-77: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/sudoku/issues/143)
