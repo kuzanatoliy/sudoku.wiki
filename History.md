@@ -151,3 +151,5 @@
 [S-76: use permissions in pipelines](https://github.com/kuzanatoliy/sudoku/issues/141) - Done
 
 [S-77: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/sudoku/issues/143)
+
+[S-78: validate console errors in unit tests that check useQuery & fetch](https://github.com/kuzanatoliy/sudoku/issues/147)
