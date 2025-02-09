@@ -18,7 +18,7 @@
 
 [S-10: implement sudocu play field](https://github.com/kuzanatoliy/sudoku/issues/14) - Done
 
-[S-11: add sudocu plays](https://github.com/kuzanatoliy/sudoku/issues/15) - In progress
+[S-11: add sudocu plays](https://github.com/kuzanatoliy/sudoku/issues/15) - Done
 
 [S-12: configure unit tests](https://github.com/kuzanatoliy/sudoku/issues/16) - Done
 
@@ -104,7 +104,7 @@
 
 [S-53: implement query function](https://github.com/kuzanatoliy/sudoku/issues/96) - Done
 
-[S-54: implement skeleton component](https://github.com/kuzanatoliy/sudoku/issues/97)
+[S-54: implement skeleton component](https://github.com/kuzanatoliy/sudoku/issues/97) - Done
 
 [S-55: implement modal window component](https://github.com/kuzanatoliy/sudoku/issues/98)
 
@@ -116,7 +116,7 @@
 
 [S-59: implement useDisclosure hook](https://github.com/kuzanatoliy/sudoku/issues/103) - Done
 
-[S-60: implement card component](https://github.com/kuzanatoliy/sudoku/issues/107)
+[S-60: implement card component](https://github.com/kuzanatoliy/sudoku/issues/107) - Done
 
 [S-61: update textarea component for adding static message / description](https://github.com/kuzanatoliy/sudoku/issues/108)
 
@@ -146,10 +146,10 @@
 
 [S-74: implement select component](https://github.com/kuzanatoliy/sudoku/issues/139)
 
-[S-75: update dependencies](https://github.com/kuzanatoliy/sudoku/issues/140)
+[S-75: update dependencies](https://github.com/kuzanatoliy/sudoku/issues/140) - Done
 
 [S-76: use permissions in pipelines](https://github.com/kuzanatoliy/sudoku/issues/141) - Done
 
-[S-77: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/sudoku/issues/143)
+[S-77: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/sudoku/issues/143) - Done
 
 [S-78: validate console errors in unit tests that check useQuery & fetch](https://github.com/kuzanatoliy/sudoku/issues/147)
