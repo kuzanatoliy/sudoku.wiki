@@ -153,3 +153,8 @@
 [S-77: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/sudoku/issues/143) - Done
 
 [S-78: validate console errors in unit tests that check useQuery & fetch](https://github.com/kuzanatoliy/sudoku/issues/147)
+
+[S-79: implement dynamic view component](https://github.com/kuzanatoliy/sudoku/issues/148)
+
+[S-80: implement clipboard hook](https://github.com/kuzanatoliy/sudoku/issues/149)
+
