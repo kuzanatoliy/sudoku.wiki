@@ -158,3 +158,4 @@
 
 [S-80: implement clipboard hook](https://github.com/kuzanatoliy/sudoku/issues/149)
 
+[S-81: implement debounce hook](https://github.com/kuzanatoliy/sudoku/issues/152)
