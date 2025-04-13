@@ -136,7 +136,7 @@
 
 [S-69: fix blinking for sudoku play in storybook](https://github.com/kuzanatoliy/sudoku/issues/131)
 
-[S-70: add sudoku plays part 2](https://github.com/kuzanatoliy/sudoku/issues/133)
+[S-70: add sudoku plays part 2](https://github.com/kuzanatoliy/sudoku/issues/133) - Done
 
 [S-71: rewrite plays list to grid layout](https://github.com/kuzanatoliy/sudoku/issues/136)
 
