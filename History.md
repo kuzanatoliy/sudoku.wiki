@@ -134,7 +134,7 @@
 
 [S-68: fix warrning for publick directory for plays story](https://github.com/kuzanatoliy/sudoku/issues/129) - Done
 
-[S-69: fix blinking for sudoku play in storybook](https://github.com/kuzanatoliy/sudoku/issues/131)
+[S-69: fix blinking for sudoku play in storybook](https://github.com/kuzanatoliy/sudoku/issues/131) - Done
 
 [S-70: add sudoku plays part 2](https://github.com/kuzanatoliy/sudoku/issues/133) - Done
 
@@ -152,7 +152,7 @@
 
 [S-77: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/sudoku/issues/143) - Done
 
-[S-78: validate console errors in unit tests that check useQuery & fetch](https://github.com/kuzanatoliy/sudoku/issues/147)
+[S-78: validate console errors in unit tests that check useQuery & fetch](https://github.com/kuzanatoliy/sudoku/issues/147) - Done
 
 [S-79: implement dynamic view component](https://github.com/kuzanatoliy/sudoku/issues/148)
 
