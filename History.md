@@ -161,3 +161,5 @@
 [S-81: implement debounce hook](https://github.com/kuzanatoliy/sudoku/issues/152)
 
 [S-82: stabilize cleaning pipeline](https://github.com/kuzanatoliy/sudoku/issues/155)
+
+[S-83: implement feature flags](https://github.com/kuzanatoliy/sudoku/issues/158)
