@@ -163,3 +163,5 @@
 [S-82: stabilize cleaning pipeline](https://github.com/kuzanatoliy/sudoku/issues/155)
 
 [S-83: implement feature flags](https://github.com/kuzanatoliy/sudoku/issues/158)
+
+[S-84: POC investigate storage approach for using different sources](https://github.com/kuzanatoliy/sudoku/issues/159)
