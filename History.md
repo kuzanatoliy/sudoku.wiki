@@ -165,3 +165,7 @@
 [S-83: implement feature flags](https://github.com/kuzanatoliy/sudoku/issues/158)
 
 [S-84: POC investigate storage approach for using different sources](https://github.com/kuzanatoliy/sudoku/issues/159)
+
+[S-85: add publishing to S3 bucket](https://github.com/kuzanatoliy/sudoku/issues/161)
+
+[S-86: implement object convertor hook](https://github.com/kuzanatoliy/sudoku/issues/162)
