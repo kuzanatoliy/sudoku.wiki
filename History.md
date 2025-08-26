@@ -169,3 +169,5 @@
 [S-85: add publishing to S3 bucket](https://github.com/kuzanatoliy/sudoku/issues/161)
 
 [S-86: implement object convertor hook](https://github.com/kuzanatoliy/sudoku/issues/162) - Done
+
+[S-87: investigate problem with storybook and nodejs > 22.11](https://github.com/kuzanatoliy/sudoku/issues/164)
