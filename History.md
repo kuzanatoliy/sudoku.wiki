@@ -173,3 +173,5 @@
 [S-87: investigate problem with storybook and nodejs > 22.11](https://github.com/kuzanatoliy/sudoku/issues/164)
 
 [S-88: implement wrapper that will render component in depency if it pass reference to componet](https://github.com/kuzanatoliy/sudoku/issues/166)
+
+[S-89: implement event bus](https://github.com/kuzanatoliy/sudoku/issues/168)
