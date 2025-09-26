@@ -174,4 +174,4 @@
 
 [S-88: implement wrapper that will render component in depency if it pass reference to componet](https://github.com/kuzanatoliy/sudoku/issues/166)
 
-[S-89: implement event bus](https://github.com/kuzanatoliy/sudoku/issues/168)
+[S-89: implement event bus](https://github.com/kuzanatoliy/sudoku/issues/168) - Done
